@@ -1,0 +1,28 @@
+Package: com.shinkyo.lockwall16
+Name: LockWall16
+Description: Custom lock screen and home screen wallpaper picker with clock styling
+ LockWall16 brings an iOS 16 style wallpaper picker to iOS 15.
+ .
+ - Long-press the lock screen to open a card carousel of your wallpapers
+ - Add photos from your library and pan or zoom to crop them
+ - The same image is used on the lock screen and the home screen, with no zoom or jump when unlocking
+ - Customize the lock screen clock: font, color, size, stretch and position
+ - Turn the tweak on or off in Settings > LockWall16 (respring to apply)
+ .
+ Tested on iPhone 7, iOS 15.8 with Dopamine (rootless). Requires PreferenceLoader for the settings page.
+Icon: https://shinky0o.github.io/icons/lockwall16.png
+Maintainer: Shinkyoo
+Author: Shinkyoo
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+SileoDepiction: https://shinky0o.github.io/depictions/lockwall16.json
+Homepage: https://shinky0o.github.io/
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 14816
+Filename: debs/com.shinkyo.lockwall16_1.0.0_iphoneos-arm64.deb
+Size: 5186578
+MD5sum: 8fffe539271ab89b98a6963d1d276b65
+SHA1: cf8121fa35a5584753dafedfad9f90e033398ed3
+SHA256: 22fd55598870e8ecdcde4d62b06ceb62b0a2adc74ed86342ef5d7dad78f3842e
+

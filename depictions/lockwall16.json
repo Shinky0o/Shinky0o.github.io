@@ -1,0 +1,42 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "tintColor": "#6A5CFF",
+  "headerImage": "https://shinky0o.github.io/images/banner.jpg",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**LockWall16** brings an iOS 16 style wallpaper picker to iOS 15.\n\n- Long-press the lock screen to open a card carousel of your wallpapers\n- Add photos from your library and pan or zoom to crop them\n- Same image on lock screen and home screen, no zoom or jump when unlocking\n- Customize the lock screen clock: font, color, size, stretch and position\n- Turn the tweak on or off in Settings > LockWall16 (respring to apply)\n\n*TR:* iOS 15 i\u00e7in iOS 16 tarz\u0131 duvar ka\u011f\u0131d\u0131 se\u00e7ici. Kilit ekran\u0131 saatini \u00f6zelle\u015ftir, ayarlardan a\u00e7/kapat.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "1.0.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Developer",
+          "text": "Shinkyoo"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Compatibility",
+          "text": "iOS 15, rootless (Dopamine)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Requires",
+          "text": "PreferenceLoader (Settings page)"
+        }
+      ]
+    }
+  ]
+}
